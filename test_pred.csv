@@ -1,0 +1,405 @@
+path,pred,prob
+data\test\南瓜1.png,banana,0.21744583547115326
+data\test\南瓜2.png,kiwi,0.28282415866851807
+data\test\南瓜3.png,garlic,0.2813872992992401
+data\test\卷心菜1.png,cabbage,0.25083938241004944
+data\test\卷心菜2.png,cabbage,0.6698172092437744
+data\test\卷心菜3.png,cabbage,0.692689061164856
+data\test\土豆1.png,apple,0.34789276123046875
+data\test\土豆2.png,garlic,0.18982240557670593
+data\test\土豆3.png,potato,0.45998236536979675
+data\test\木瓜1.png,pear,0.09875404834747314
+data\test\木瓜2.png,watermelon,0.20839598774909973
+data\test\木瓜3.png,kiwi,0.1097823828458786
+data\test\白萝卜1.png,raddish,0.9315318465232849
+data\test\白萝卜2.png,garlic,0.1680709421634674
+data\test\白萝卜3.png,turnip,0.4028819799423218
+data\test\胡萝卜1.png,sweetpotato,0.430223286151886
+data\test\胡萝卜2.png,apple,0.17575466632843018
+data\test\胡萝卜3.png,sweetpotato,0.3747956156730652
+data\test\苦瓜1.png,watermelon,0.364860475063324
+data\test\苦瓜2.png,cabbage,0.2237282395362854
+data\test\苦瓜3.png,lettuce,0.35887014865875244
+data\test\菜花1.png,garlic,0.3897358179092407
+data\test\菜花2.png,garlic,0.2255338728427887
+data\test\菜花3.png,garlic,0.29528185725212097
+data\test\葫芦1.png,jalepeno,0.20509566366672516
+data\test\葫芦2.png,pear,0.2227458357810974
+data\test\葫芦3.png,pear,0.16435851156711578
+data\test\西兰花1.png,cabbage,0.32196953892707825
+data\test\西兰花2.png,pineapple,0.08836664259433746
+data\test\西兰花3.png,pineapple,0.15789012610912323
+data\test\西红柿1.png,pineapple,0.2877943217754364
+data\test\西红柿2.png,tomato,0.7438803315162659
+data\test\西红柿3.png,peas,0.3730941712856293
+data\test\豆角1.png,spinach,0.1683097928762436
+data\test\豆角2.png,spinach,0.3318062126636505
+data\test\豆角3.png,pineapple,0.0869717225432396
+data\test\辣椒1.png,pear,0.10923294723033905
+data\test\辣椒2.png,mango,0.14149931073188782
+data\test\辣椒3.png,paprika,0.20669503509998322
+data\test\青茄子1.png,grapes,0.1391175389289856
+data\test\青茄子2.png,kiwi,0.26471447944641113
+data\test\青茄子3.png,apple,0.15415436029434204
+data\test\黄瓜1.png,spinach,0.1502240002155304
+data\test\黄瓜2.png,peas,0.31050997972488403
+data\test\黄瓜3.png,pear,0.1767984926700592
+data\test\apple\Image_1.jpg,apple,0.8220921158790588
+data\test\apple\Image_10.jpg,apple,0.8220921158790588
+data\test\apple\Image_2.jpg,apple,0.29376769065856934
+data\test\apple\Image_3.jpg,apple,0.2643440365791321
+data\test\apple\Image_4.jpg,apple,0.4708738923072815
+data\test\apple\Image_5.jpg,bell pepper,0.49796903133392334
+data\test\apple\Image_6.JPG,apple,0.4253914952278137
+data\test\apple\Image_7.jpg,tomato,0.38131245970726013
+data\test\apple\Image_8.jpg,apple,0.29677191376686096
+data\test\apple\Image_9.jpg,apple,0.17106930911540985
+data\test\banana\Image_1.jpg,banana,0.9339098334312439
+data\test\banana\Image_10.jpg,banana,0.9339098334312439
+data\test\banana\Image_2.jpg,banana,0.5432316660881042
+data\test\banana\Image_3.jpg,banana,0.9943727254867554
+data\test\banana\Image_4.jpg,banana,0.9623072147369385
+data\test\banana\Image_5.jpg,banana,0.990694522857666
+data\test\banana\Image_6.jpg,banana,0.9848232269287109
+data\test\banana\Image_8.jpg,banana,0.9993724226951599
+data\test\banana\Image_9.jpg,banana,0.8081760406494141
+data\test\beetroot\Image_1.jpg,beetroot,0.6490252017974854
+data\test\beetroot\Image_10.jpg,pomegranate,0.35539186000823975
+data\test\beetroot\Image_2.jpg,pomegranate,0.44780856370925903
+data\test\beetroot\Image_3.jpg,beetroot,0.6890720129013062
+data\test\beetroot\Image_4.jpg,pomegranate,0.362076997756958
+data\test\beetroot\Image_5.jpg,tomato,0.25225672125816345
+data\test\beetroot\Image_6.jpg,beetroot,0.5190299153327942
+data\test\beetroot\Image_7.jpg,beetroot,0.39534690976142883
+data\test\beetroot\Image_8.jpg,beetroot,0.5785797238349915
+data\test\beetroot\Image_9.jpg,beetroot,0.7146291732788086
+data\test\bell pepper\Image_1.jpg,bell pepper,0.5144943594932556
+data\test\bell pepper\Image_10.jpg,jalepeno,0.21637797355651855
+data\test\bell pepper\Image_2.jpg,jalepeno,0.21637797355651855
+data\test\bell pepper\Image_3.jpeg,bell pepper,0.6333386898040771
+data\test\bell pepper\Image_4.jpg,bell pepper,0.7904309630393982
+data\test\bell pepper\Image_5.jpg,tomato,0.3522416353225708
+data\test\bell pepper\Image_6.jpg,bell pepper,0.5895816087722778
+data\test\bell pepper\Image_7.jpg,tomato,0.4887206256389618
+data\test\bell pepper\Image_8.jpg,chilli pepper,0.2932681143283844
+data\test\bell pepper\Image_9.jpg,bell pepper,0.5144943594932556
+data\test\cabbage\Image_1.jpg,cabbage,0.7922486066818237
+data\test\cabbage\Image_10.jpg,cabbage,0.7922486066818237
+data\test\cabbage\Image_2.jpg,cabbage,0.7701461911201477
+data\test\cabbage\Image_3.jpg,cabbage,0.8851249814033508
+data\test\cabbage\Image_4.jpg,cabbage,0.8734762072563171
+data\test\cabbage\Image_5.jpg,cabbage,0.8066133856773376
+data\test\cabbage\Image_6.jpg,lettuce,0.6283011436462402
+data\test\cabbage\Image_7.jpg,cabbage,0.7198192477226257
+data\test\cabbage\Image_8.jpg,cabbage,0.9045113325119019
+data\test\cabbage\Image_9.jpg,cabbage,0.8361945748329163
+data\test\capsicum\Image_1.jpg,bell pepper,0.6690610647201538
+data\test\capsicum\Image_10.jpg,bell pepper,0.6690610647201538
+data\test\capsicum\Image_2.jpg,jalepeno,0.40844979882240295
+data\test\capsicum\Image_3.JPG,bell pepper,0.29692989587783813
+data\test\capsicum\Image_4.jpg,bell pepper,0.31452953815460205
+data\test\capsicum\Image_5.jpg,jalepeno,0.3085883855819702
+data\test\capsicum\Image_6.jpg,tomato,0.48136836290359497
+data\test\capsicum\Image_7.jpg,bell pepper,0.4730840027332306
+data\test\capsicum\Image_8.jpg,chilli pepper,0.5775969624519348
+data\test\capsicum\Image_9.jpg,chilli pepper,0.3626651167869568
+data\test\carrot\Image_1.jpg,carrot,0.9624832272529602
+data\test\carrot\Image_10.jpg,carrot,0.9624832272529602
+data\test\carrot\Image_2.jpg,carrot,0.9788910746574402
+data\test\carrot\Image_3.jpg,carrot,0.8613399863243103
+data\test\carrot\Image_4.png,carrot,0.9871178865432739
+data\test\carrot\Image_5.jpg,carrot,0.6754171252250671
+data\test\carrot\Image_6.jpg,carrot,0.9958739876747131
+data\test\carrot\Image_7.JPG,carrot,0.8615763187408447
+data\test\carrot\Image_8.jpg,carrot,0.8220776915550232
+data\test\carrot\Image_9.jpeg,carrot,0.8900560140609741
+data\test\cauliflower\Image_1.jpg,cauliflower,0.39901918172836304
+data\test\cauliflower\Image_10.jpg,cauliflower,0.8982911109924316
+data\test\cauliflower\Image_2.jpg,cauliflower,0.9859567880630493
+data\test\cauliflower\Image_3.jpg,cauliflower,0.9991115927696228
+data\test\cauliflower\Image_4.jpg,cauliflower,0.7505143284797668
+data\test\cauliflower\Image_5.JPG,cauliflower,0.18599331378936768
+data\test\cauliflower\Image_6.jpg,cauliflower,0.9690790772438049
+data\test\cauliflower\Image_7.jpg,cauliflower,0.9454139471054077
+data\test\cauliflower\Image_8.jpg,cauliflower,0.5834139585494995
+data\test\cauliflower\Image_9.jpg,cauliflower,0.3139713704586029
+data\test\chilli pepper\Image_1.jpg,bell pepper,0.4428779184818268
+data\test\chilli pepper\Image_10.jpg,bell pepper,0.4428779184818268
+data\test\chilli pepper\Image_2.png,chilli pepper,0.7110827565193176
+data\test\chilli pepper\Image_3.jpg,bell pepper,0.4343734085559845
+data\test\chilli pepper\Image_4.jpg,chilli pepper,0.500686526298523
+data\test\chilli pepper\Image_5.png,chilli pepper,0.6414427757263184
+data\test\chilli pepper\Image_6.jpeg,chilli pepper,0.5358750820159912
+data\test\chilli pepper\Image_7.jpg,chilli pepper,0.4447167217731476
+data\test\chilli pepper\Image_8.jpg,chilli pepper,0.43187811970710754
+data\test\chilli pepper\Image_9.jpg,chilli pepper,0.6905760169029236
+data\test\corn\Image_1.jpg,sweetcorn,0.6986134052276611
+data\test\corn\Image_10.jpg,pineapple,0.12058988958597183
+data\test\corn\Image_2.jpg,corn,0.5603454113006592
+data\test\corn\Image_3.jpg,sweetcorn,0.6915262341499329
+data\test\corn\Image_4.jpg,corn,0.5156064629554749
+data\test\corn\Image_5.jpg,sweetcorn,0.6222847700119019
+data\test\corn\Image_6.jpg,corn,0.5404266119003296
+data\test\corn\Image_7.jpg,sweetcorn,0.7226541638374329
+data\test\corn\Image_8.jpg,sweetcorn,0.7815778851509094
+data\test\corn\Image_9.jpg,sweetcorn,0.7673516273498535
+data\test\cucumber\Image_1.jpg,cucumber,0.2984147369861603
+data\test\cucumber\Image_10.jpg,cucumber,0.2984147369861603
+data\test\cucumber\Image_2.jpg,cucumber,0.26797184348106384
+data\test\cucumber\Image_3.jpg,cucumber,0.4638323187828064
+data\test\cucumber\Image_4.jpg,cucumber,0.890052080154419
+data\test\cucumber\Image_5.jpg,cucumber,0.9705401062965393
+data\test\cucumber\Image_6.jpg,cucumber,0.6643638610839844
+data\test\cucumber\Image_7.jpg,cucumber,0.7956256866455078
+data\test\cucumber\Image_8.jpg,cucumber,0.4247535467147827
+data\test\cucumber\Image_9.jpg,cucumber,0.5513911247253418
+data\test\eggplant\Image_1.jpg,eggplant,0.9662252068519592
+data\test\eggplant\Image_10.jpg,eggplant,0.42437267303466797
+data\test\eggplant\Image_2.jpg,eggplant,0.9864018559455872
+data\test\eggplant\Image_3.jpg,eggplant,0.9410920143127441
+data\test\eggplant\Image_4.jpg,eggplant,0.9969823956489563
+data\test\eggplant\Image_5.jpg,eggplant,0.9989469647407532
+data\test\eggplant\Image_6.jpg,eggplant,0.9932194352149963
+data\test\eggplant\Image_7.jpg,eggplant,0.9631416201591492
+data\test\eggplant\Image_8.jpg,eggplant,0.9420644044876099
+data\test\eggplant\Image_9.jpg,jalepeno,0.24368059635162354
+data\test\garlic\Image_1.jpg,garlic,0.6254016160964966
+data\test\garlic\Image_10.jpg,garlic,0.8222914338111877
+data\test\garlic\Image_2.jpg,garlic,0.540106475353241
+data\test\garlic\Image_3.jpg,garlic,0.5439184308052063
+data\test\garlic\Image_4.jpg,garlic,0.3542328178882599
+data\test\garlic\Image_5.jpg,garlic,0.6900094747543335
+data\test\garlic\Image_6.jpg,garlic,0.534540057182312
+data\test\garlic\Image_7.jpg,garlic,0.7418465614318848
+data\test\garlic\Image_8.jpg,garlic,0.6073697805404663
+data\test\garlic\Image_9.jpg,garlic,0.21671782433986664
+data\test\ginger\Image_1.jpg,ginger,0.881817102432251
+data\test\ginger\Image_10.jpg,ginger,0.6532683968544006
+data\test\ginger\Image_2.jpg,ginger,0.6532683968544006
+data\test\ginger\Image_3.jpg,ginger,0.8461474180221558
+data\test\ginger\Image_4.jpg,ginger,0.6432299017906189
+data\test\ginger\Image_5.jpg,ginger,0.8180186748504639
+data\test\ginger\Image_6.jpg,ginger,0.6259289383888245
+data\test\ginger\Image_7.jpg,ginger,0.7091203927993774
+data\test\ginger\Image_8.jpg,ginger,0.4732778072357178
+data\test\ginger\Image_9.jpg,orange,0.32693421840667725
+data\test\grapes\Image_1.jpg,grapes,0.7651070952415466
+data\test\grapes\Image_10.jpg,grapes,0.8988528251647949
+data\test\grapes\Image_2.jpg,grapes,0.9870486855506897
+data\test\grapes\Image_3.jpg,grapes,0.863287091255188
+data\test\grapes\Image_4.jpg,grapes,0.9942581653594971
+data\test\grapes\Image_5.jpeg,grapes,0.9257667660713196
+data\test\grapes\Image_6.jpg,pomegranate,0.2930401563644409
+data\test\grapes\Image_7.JPG,grapes,0.5409155488014221
+data\test\grapes\Image_8.jpg,grapes,0.9802131056785583
+data\test\grapes\Image_9.jpg,grapes,0.7741415500640869
+data\test\jalepeno\Image_1.jpeg,jalepeno,0.4578591585159302
+data\test\jalepeno\Image_10.jpg,jalepeno,0.5069118738174438
+data\test\jalepeno\Image_2.jpg,jalepeno,0.9678965210914612
+data\test\jalepeno\Image_3.jpg,jalepeno,0.27029183506965637
+data\test\jalepeno\Image_4.jpg,jalepeno,0.40771135687828064
+data\test\jalepeno\Image_5.jpg,jalepeno,0.6871156692504883
+data\test\jalepeno\Image_6.jpg,cucumber,0.6669449210166931
+data\test\jalepeno\Image_7.jpg,jalepeno,0.22338466346263885
+data\test\jalepeno\Image_8.jpg,jalepeno,0.6538465023040771
+data\test\jalepeno\Image_9.jpg,jalepeno,0.719187319278717
+data\test\kiwi\Image_1.jpg,kiwi,0.7172674536705017
+data\test\kiwi\Image_10.jpg,kiwi,0.9997096657752991
+data\test\kiwi\Image_2.jpg,kiwi,0.9126080274581909
+data\test\kiwi\Image_3.jpg,kiwi,0.9061720967292786
+data\test\kiwi\Image_4.jpg,kiwi,0.9997361302375793
+data\test\kiwi\Image_5.jpg,kiwi,0.9959139227867126
+data\test\kiwi\Image_6.jpg,kiwi,0.5366408824920654
+data\test\kiwi\Image_7.jpg,kiwi,0.9842498302459717
+data\test\kiwi\Image_8.jpg,kiwi,0.9282224178314209
+data\test\kiwi\Image_9.jpg,kiwi,0.999864935874939
+data\test\lemon\Image_1.png,lemon,0.9338362216949463
+data\test\lemon\Image_10.jpg,orange,0.3278774917125702
+data\test\lemon\Image_2.jpg,lemon,0.9783798456192017
+data\test\lemon\Image_3.jpg,lemon,0.8635825514793396
+data\test\lemon\Image_4.jpg,lemon,0.9669694304466248
+data\test\lemon\Image_5.jpg,lemon,0.9033272862434387
+data\test\lemon\Image_6.png,lemon,0.9882793426513672
+data\test\lemon\Image_7.jpg,lemon,0.9404944777488708
+data\test\lemon\Image_8.jpg,lemon,0.6960241794586182
+data\test\lemon\Image_9.png,lemon,0.8929072022438049
+data\test\lettuce\Image_1.jpg,cabbage,0.39680030941963196
+data\test\lettuce\Image_10.jpg,lettuce,0.8056584000587463
+data\test\lettuce\Image_2.jpg,lettuce,0.5057176351547241
+data\test\lettuce\Image_3.jpg,lettuce,0.7656756043434143
+data\test\lettuce\Image_4.jpg,cabbage,0.5168297290802002
+data\test\lettuce\Image_5.jpeg,lettuce,0.7299932837486267
+data\test\lettuce\Image_6.jpg,lettuce,0.36506155133247375
+data\test\lettuce\Image_7.jpg,lettuce,0.557251513004303
+data\test\lettuce\Image_8.jpg,lettuce,0.657412052154541
+data\test\lettuce\Image_9.jpg,lettuce,0.821218729019165
+data\test\mango\Image_1.jpg,mango,0.27089592814445496
+data\test\mango\Image_10.jpg,mango,0.6707645058631897
+data\test\mango\Image_2.jpg,mango,0.6780306696891785
+data\test\mango\Image_3.jpg,mango,0.5078092217445374
+data\test\mango\Image_4.jpg,mango,0.6849895715713501
+data\test\mango\Image_5.jpg,mango,0.4103623330593109
+data\test\mango\Image_6.jpg,mango,0.6136851906776428
+data\test\mango\Image_7.jpg,mango,0.8283630609512329
+data\test\mango\Image_8.jpg,mango,0.4423530399799347
+data\test\mango\Image_9.jpg,banana,0.5629074573516846
+data\test\onion\Image_1.jpg,onion,0.9664212465286255
+data\test\onion\Image_10.jpg,onion,0.9664212465286255
+data\test\onion\Image_2.jpg,onion,0.8032203316688538
+data\test\onion\Image_3.jpg,eggplant,0.4439050257205963
+data\test\onion\Image_4.jpg,garlic,0.21250607073307037
+data\test\onion\Image_5.jpg,onion,0.787695050239563
+data\test\onion\Image_6.jpg,onion,0.561600387096405
+data\test\onion\Image_7.png,onion,0.9450311660766602
+data\test\onion\Image_8.jpg,potato,0.5866262316703796
+data\test\onion\Image_9.jpg,potato,0.3004969358444214
+data\test\orange\Image_1.png,orange,0.9633479714393616
+data\test\orange\Image_10.png,orange,0.9633479714393616
+data\test\orange\Image_2.jpg,orange,0.7743188738822937
+data\test\orange\Image_3.jpg,orange,0.9866251945495605
+data\test\orange\Image_4.jpg,orange,0.866993248462677
+data\test\orange\Image_5.jpg,orange,0.9863980412483215
+data\test\orange\Image_6.jpg,orange,0.576945424079895
+data\test\orange\Image_7.jpg,orange,0.9669181704521179
+data\test\orange\Image_8.jpeg,orange,0.8234209418296814
+data\test\orange\Image_9.jpg,lemon,0.6693130135536194
+data\test\paprika\Image_1.jpg,paprika,0.9999794960021973
+data\test\paprika\Image_10.jpg,paprika,0.9999794960021973
+data\test\paprika\Image_2.jpg,paprika,0.9995551705360413
+data\test\paprika\Image_3.jpg,paprika,0.9969930648803711
+data\test\paprika\Image_4.jpg,bell pepper,0.2903910279273987
+data\test\paprika\Image_5.jpg,tomato,0.2864450216293335
+data\test\paprika\Image_6.jpg,tomato,0.6065198183059692
+data\test\paprika\Image_7.jpg,paprika,0.9948327541351318
+data\test\paprika\Image_8.jpg,tomato,0.4843539893627167
+data\test\paprika\Image_9.jpg,chilli pepper,0.39380499720573425
+data\test\pear\Image_1.jpg,pear,0.4935169816017151
+data\test\pear\Image_10.jpg,pear,0.9986522793769836
+data\test\pear\Image_2.jpg,pear,0.6905627846717834
+data\test\pear\Image_3.jpg,pear,0.9986522793769836
+data\test\pear\Image_4.jpg,pear,0.9927581548690796
+data\test\pear\Image_5.jpg,pear,0.8692309260368347
+data\test\pear\Image_6.jpg,pear,0.973310649394989
+data\test\pear\Image_7.jpg,pear,0.9973378777503967
+data\test\pear\Image_8.jpg,pear,0.6905627846717834
+data\test\pear\Image_9.jpg,pear,0.4935169816017151
+data\test\peas\Image_1.jpg,peas,0.904920756816864
+data\test\peas\Image_10.jpg,peas,0.9999693632125854
+data\test\peas\Image_2.jpg,peas,0.8355486989021301
+data\test\peas\Image_3.jpg,peas,0.7878473401069641
+data\test\peas\Image_4.jpg,peas,0.9827405214309692
+data\test\peas\Image_5.jpg,peas,0.9991893172264099
+data\test\peas\Image_6.png,peas,0.7317930459976196
+data\test\peas\Image_7.jpg,peas,0.7869039177894592
+data\test\peas\Image_8.jpg,peas,0.997861921787262
+data\test\peas\Image_9.jpg,peas,0.584786593914032
+data\test\pineapple\Image_1.jpg,pineapple,0.9976391792297363
+data\test\pineapple\Image_10.jpg,pineapple,0.7641004323959351
+data\test\pineapple\Image_2.jpg,cabbage,0.7305083274841309
+data\test\pineapple\Image_3.jpg,pineapple,0.8168817758560181
+data\test\pineapple\Image_4.jpg,pineapple,0.9654915928840637
+data\test\pineapple\Image_5.jpg,pineapple,0.9999916553497314
+data\test\pineapple\Image_6.jpg,pineapple,0.8983703851699829
+data\test\pineapple\Image_7.jpg,pineapple,0.990929901599884
+data\test\pineapple\Image_8.jpg,pineapple,0.999286949634552
+data\test\pineapple\Image_9.jpg,pineapple,0.9987461566925049
+data\test\pomegranate\Image_1.jpg,pomegranate,0.9894619584083557
+data\test\pomegranate\Image_10.jpg,pomegranate,0.9894619584083557
+data\test\pomegranate\Image_2.jpg,pomegranate,0.8630158305168152
+data\test\pomegranate\Image_3.jpg,pomegranate,0.9977694749832153
+data\test\pomegranate\Image_4.jpg,pomegranate,0.532973051071167
+data\test\pomegranate\Image_5.jpg,pomegranate,0.9915565252304077
+data\test\pomegranate\Image_6.jpg,pomegranate,0.9983242154121399
+data\test\pomegranate\Image_7.jpg,pomegranate,0.9858735799789429
+data\test\pomegranate\Image_8.jpg,pomegranate,0.9675085544586182
+data\test\pomegranate\Image_9.jpg,pomegranate,0.9982296824455261
+data\test\potato\Image_1.jpg,pear,0.3334256410598755
+data\test\potato\Image_10.jpg,potato,0.7867545485496521
+data\test\potato\Image_2.jpg,banana,0.2420113980770111
+data\test\potato\Image_3.jpg,potato,0.2847413718700409
+data\test\potato\Image_4.jpg,potato,0.8460671901702881
+data\test\potato\Image_5.JPG,potato,0.25883176922798157
+data\test\potato\Image_6.jpg,potato,0.6581931114196777
+data\test\potato\Image_7.jpg,mango,0.7122148871421814
+data\test\potato\Image_8.jpg,pineapple,0.3553661108016968
+data\test\potato\Image_9.jpg,sweetpotato,0.6087900400161743
+data\test\raddish\Image_1.jpg,raddish,0.9749515652656555
+data\test\raddish\Image_10.jpg,raddish,0.9749515652656555
+data\test\raddish\Image_2.jpg,raddish,0.7417697906494141
+data\test\raddish\Image_3.jpg,raddish,0.9853853583335876
+data\test\raddish\Image_4.jpg,raddish,0.9728873372077942
+data\test\raddish\Image_5.png,watermelon,0.5165242552757263
+data\test\raddish\Image_6.jpg,raddish,0.9361454248428345
+data\test\raddish\Image_7.jpg,raddish,0.7670573592185974
+data\test\raddish\Image_8.jpg,raddish,0.7913150787353516
+data\test\raddish\Image_9.jpeg,raddish,0.9777203798294067
+data\test\soy beans\Image_1.jpg,soy beans,0.9999397993087769
+data\test\soy beans\Image_10.jpg,soy beans,0.3638251721858978
+data\test\soy beans\Image_2.jpg,soy beans,0.9912413358688354
+data\test\soy beans\Image_3.jpg,soy beans,0.9993917942047119
+data\test\soy beans\Image_4.jpg,soy beans,0.9997316002845764
+data\test\soy beans\Image_5.jpg,soy beans,0.9999852180480957
+data\test\soy beans\Image_6.jpg,soy beans,0.9984604120254517
+data\test\soy beans\Image_7.jpg,soy beans,0.9998841285705566
+data\test\soy beans\Image_8.jpg,soy beans,0.9935500025749207
+data\test\soy beans\Image_9.jpg,soy beans,0.987514078617096
+data\test\spinach\Image_1.jpg,pineapple,0.3397522568702698
+data\test\spinach\Image_10.jpg,cabbage,0.5249642729759216
+data\test\spinach\Image_2.jpg,lettuce,0.3996199071407318
+data\test\spinach\Image_3.jpg,lettuce,0.49592119455337524
+data\test\spinach\Image_4.jpg,spinach,0.21216358244419098
+data\test\spinach\Image_5.jpg,lettuce,0.47376906871795654
+data\test\spinach\Image_6.jpg,spinach,0.37696003913879395
+data\test\spinach\Image_7.jpg,spinach,0.5886361002922058
+data\test\spinach\Image_8.jpg,cabbage,0.498950719833374
+data\test\spinach\Image_9.jpg,spinach,0.25753000378608704
+data\test\sweetcorn\Image_1.jpg,sweetcorn,0.7824735045433044
+data\test\sweetcorn\Image_10.jpg,sweetcorn,0.8060032725334167
+data\test\sweetcorn\Image_2.jpg,sweetcorn,0.7282317876815796
+data\test\sweetcorn\Image_3.jpg,sweetcorn,0.7486546039581299
+data\test\sweetcorn\Image_4.jpg,sweetcorn,0.7128139734268188
+data\test\sweetcorn\Image_5.jpg,sweetcorn,0.6915262341499329
+data\test\sweetcorn\Image_6.jpg,sweetcorn,0.7087871432304382
+data\test\sweetcorn\Image_7.jpg,sweetcorn,0.8838348984718323
+data\test\sweetcorn\Image_8.jpg,sweetcorn,0.7600758671760559
+data\test\sweetcorn\Image_9.jpg,sweetcorn,0.6986134052276611
+data\test\sweetpotato\Image_1.jpg,sweetpotato,0.7996665835380554
+data\test\sweetpotato\Image_10.jpg,beetroot,0.7515689730644226
+data\test\sweetpotato\Image_2.jpg,beetroot,0.7515689730644226
+data\test\sweetpotato\Image_3.jpg,sweetpotato,0.6961923837661743
+data\test\sweetpotato\Image_4.jpg,sweetpotato,0.8586614727973938
+data\test\sweetpotato\Image_5.jpg,sweetpotato,0.477192759513855
+data\test\sweetpotato\Image_6.jpg,sweetpotato,0.5451356172561646
+data\test\sweetpotato\Image_7.jpg,sweetpotato,0.5986915230751038
+data\test\sweetpotato\Image_8.jpg,sweetpotato,0.8586614727973938
+data\test\sweetpotato\Image_9.jpg,sweetpotato,0.7996665835380554
+data\test\tomato\Image_1.jpg,tomato,0.9875779747962952
+data\test\tomato\Image_10.jpg,tomato,0.9875779747962952
+data\test\tomato\Image_2.jpg,tomato,0.9843209981918335
+data\test\tomato\Image_3.jpg,tomato,0.9731974601745605
+data\test\tomato\Image_4.jpg,tomato,0.9288905262947083
+data\test\tomato\Image_5.jpg,tomato,0.9893137812614441
+data\test\tomato\Image_6.jpg,tomato,0.7697633504867554
+data\test\tomato\Image_7.jpg,tomato,0.9812449216842651
+data\test\tomato\Image_8.jpg,tomato,0.5365622639656067
+data\test\tomato\Image_9.jpg,tomato,0.8819344639778137
+data\test\turnip\Image_1.jpg,turnip,0.877285897731781
+data\test\turnip\Image_10.jpg,turnip,0.877285897731781
+data\test\turnip\Image_2.jpg,turnip,0.6222352385520935
+data\test\turnip\Image_3.jpg,turnip,0.9860243201255798
+data\test\turnip\Image_4.jpg,turnip,0.7914775013923645
+data\test\turnip\Image_5.jpg,turnip,0.993010938167572
+data\test\turnip\Image_6.jpg,turnip,0.8943663239479065
+data\test\turnip\Image_7.jpg,turnip,0.9221317768096924
+data\test\turnip\Image_8.jpg,turnip,0.9995689988136292
+data\test\turnip\Image_9.jpg,turnip,0.8803672790527344
+data\test\watermelon\Image_1.jpg,watermelon,0.9933491349220276
+data\test\watermelon\Image_10.jpg,watermelon,0.9821126461029053
+data\test\watermelon\Image_2.jpg,watermelon,0.9713555574417114
+data\test\watermelon\Image_3.jpg,pineapple,0.36590927839279175
+data\test\watermelon\Image_4.jpg,watermelon,0.9593684077262878
+data\test\watermelon\Image_5.jpg,watermelon,0.8446986079216003
+data\test\watermelon\Image_6.jpg,watermelon,0.9646140336990356
+data\test\watermelon\Image_7.jpg,watermelon,0.9945496916770935
+data\test\watermelon\Image_8.jpg,watermelon,0.999065101146698
+data\test\watermelon\Image_9.jpg,watermelon,0.917978048324585

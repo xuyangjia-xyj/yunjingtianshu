@@ -1,0 +1,601 @@
+<!doctype html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+
+    <title>智慧农业大数据展示</title>
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/jquery.js"></script>
+    <script>
+        $(function() {
+            $('.myscroll').myScroll({
+                speed: 60, //数值越大，速度越慢
+                rowHeight: 38 //li的高度
+            });
+            $('#FontScroll2').myScroll({
+                speed: 60, //数值越大，速度越慢
+                rowHeight: 38 //li的高度
+            });
+        })
+
+        $(document).ready(function() {
+            var whei = $(window).width()
+            $("html").css({
+                fontSize: whei / 22
+            });
+            $(window).resize(function() {
+                var whei = $(window).width();
+                $("html").css({
+                    fontSize: whei / 22
+                })
+            });
+        });
+    </script>
+</head>
+
+<body>
+
+    <div class="main">
+
+        <!--头部-->
+        <div class="header">
+            <div class="header-left" id="time"></div>
+            <div class="header-cen">
+                <h1>智慧农业大数据展示</h1>
+            </div>
+            <div class="header-right" style="text-align: right; padding-right: 30px; line-height: 1.2rem;">
+                <button id="back-to-home" style="
+                    background: linear-gradient(135deg, #0e4a6f 0%, #1b8ab0 100%);
+                    border: 1px solid #55bcd4;
+                    color: white;
+                    padding: 8px 20px;
+                    font-size: 16px;
+                    cursor: pointer;
+                    border-radius: 4px;
+                    transition: all 0.3s ease;
+                    text-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+                    box-shadow: 0 0 10px rgba(85, 188, 212, 0.5);
+                ">
+                    <i class="fas fa-home me-2"></i>返回主页
+                </button>
+            </div>
+        </div>
+        
+        <!--中间-->
+        <div class="content">
+            <!--左边-->
+            <div class="content-left fl">
+                <!--左上-->
+                <div class="left-top">
+                    <div class="title">
+                        <span>基本信息</span>
+                    </div>
+                    <div class="list">
+                        <p>托各地丰富的无公害、应季的果蔬资源、海鲜资源、山地及海域资源以及农村特色人文资源而搭建，集优质资源整合、优化、流通于一体，涵盖有机蔬果产品、特色平价海鲜、农村生态人文旅游</p>
+                        <ul>
+                            <li>建筑面积：1168亩</li>
+                            <li>农户总数：867户</li>
+                            <li>人口总数：13万</li>
+                            <li>年总产值：680万</li>
+                            <li>年总产值：4651万</li>
+                            <li>年总产值：4546万</li>
+                        </ul>
+                    </div>
+                </div>
+                <!--左中-->
+                <div class="left-center">
+                    <div class="title">
+                        <span>蔬菜类别</span>
+                    </div>
+                    <div class="allnav" id="ceshi"></div>
+                </div>
+                <!--左下-->
+                <div class="left-bottom">
+                    <div class="title">
+                        <span>产量/种植面积</span>
+                    </div>
+                    <div class="allnav" id="ceshi2"></div>
+                </div>
+            </div>
+            <!--中间-->
+            <div class="content-center fl">
+                <!--头部-->
+                <div class="center-top">
+                    <div class="top-title">
+                        <ul>
+                            <li>
+                                <p>种植基地</p>
+                                <span>3</span>
+                                <span>6</span>
+                                <span>5</span>
+                                <b>个</b>
+                            </li>
+                            <li>
+                                <p>已接入</p>
+                                <span>8</span>
+                                <span>3</span>
+                                <b>%</b>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="top-bottom">
+                        <div class="allnav" id="ceshi8"></div>
+                    </div>
+                </div>
+                <!--底部-->
+                <div class="center-bottom">
+                    <div class="bottom-left fl">
+                        <div class="allnav" id="ceshi6"></div>
+                    </div>
+                    <div class="bottom-right fr">
+                        <div class="allnav" id="ceshi7" style="width: 100%;height: 100%;"></div>
+                    </div>
+                </div>
+            </div>
+            <!--右边-->
+            <div class="content-right fr">
+                <!--右上-->
+                <div class="right-top">
+                    <!--选项卡内容-->
+                    <div id="tab_header">
+                        <ul>
+                            <li class="selected">灾害预警</li>
+                            <li>气象监测</li>
+                        </ul>
+                    </div>
+                    <!--内容-->
+                    <div id="tab_content">
+                        <div class="dom" style="display: block">
+                            <ul>
+                                <li>
+                                    <p>高温预警</p>
+                                    <span>3</span>
+                                    <label>个</label>
+                                </li>
+                                <li>
+                                    <p>暴雨预警</p>
+                                    <span>2</span>
+                                    <label>个</label>
+                                </li>
+                                <li>
+                                    <p>病虫害预警</p>
+                                    <span>5</span>
+                                    <label>个</label>
+                                </li>
+                            </ul>
+                            <div class="list-t">
+                                <ul>
+                                    <li>
+                                        <span>红色</span>
+                                        <p>严重</p>
+                                    </li>
+                                    <li>
+                                        <span>橙色</span>
+                                        <p>较重</p>
+                                    </li>
+                                    <li>
+                                        <span>黄色</span>
+                                        <p>一般</p>
+                                    </li>
+                                    <li>
+                                        <span>蓝色</span>
+                                        <p>轻微</p>
+                                    </li>
+                                    <li>
+                                        <span>绿色</span>
+                                        <p>正常</p>
+                                    </li>
+                                    <li>
+                                        <span>白色</span>
+                                        <p>无预警</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="dom" style="display: none">
+                            <div class="listStyle">
+                                <span>温度：<strong>25.6</strong>°C</span>
+                                <span>湿度：<strong>68</strong>%</span>
+                                <span>风速：<strong>3.2</strong>m/s</span>
+                                <span>降雨量：<strong>12.5</strong>mm</span>
+                                <span>土壤湿度：<strong>45</strong>%</span>
+                                <span>光照强度：<strong>8500</strong>lux</span>
+                                <span>CO2浓度：<strong>420</strong>ppm</span>
+                                <span>pH值：<strong>6.8</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--右中-->
+                <div class="right-center">
+                    <div class="title">
+                        <span>灾害预警</span>
+                    </div>
+                    <div class="echart wenzi">
+                        <div class="gun" style="display: flex; width: 100%;">
+                            <span style="width: 20%; text-align: left;">类型</span>
+                            <span style="width: 25%; text-align: left;">地区</span>
+                            <span style="width: 55%; text-align: left;">建议</span>
+                        </div>
+                        <div id="FontScroll" class="myscroll">
+                            <ul>
+                                <li>
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                                        <span style="width: 20%; text-align: left;">
+                                            <b>大风</b>
+                                        </span>
+                                        <span style="width: 25%; text-align: left;">安徽桐城</span>
+                                        <span style="width: 55%; text-align: left;">关紧门窗，收好阳台花盆杂物</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                                        <span style="width: 20%; text-align: left;">
+                                            <b>暴雨</b>
+                                        </span>
+                                        <span style="width: 25%; text-align: left;">江西崇仁</span>
+                                        <span style="width: 55%; text-align: left;">远离河道和山坡，低洼地带快转移</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                                        <span style="width: 20%; text-align: left;">
+                                            <b>雷电</b>
+                                        </span>
+                                        <span style="width: 25%; text-align: left;">江西修水</span>
+                                        <span style="width: 55%; text-align: left;">关好门窗，远离大树和电线杆</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                                        <span style="width: 20%; text-align: left;">
+                                            <b>暴雨</b>
+                                        </span>
+                                        <span style="width: 25%; text-align: left;">福建大田</span>
+                                        <span style="width: 55%; text-align: left;">远离山坡和大树，低洼地带快转移</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                                        <span style="width: 20%; text-align: left;">
+                                            <b>雷电</b>
+                                        </span>
+                                        <span style="width: 25%; text-align: left;">新疆吉木乃</span>
+                                        <span style="width: 55%; text-align: left;">远离大树和金属物，关好门窗</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                                        <span style="width: 20%; text-align: left;">
+                                            <b>雷电</b>
+                                        </span>
+                                        <span style="width: 25%; text-align: left;">新疆布尔津</span>
+                                        <span style="width: 55%; text-align: left;">远离大树和电线杆，躲进结实房屋</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                                        <span style="width: 20%; text-align: left;">
+                                            <b>雷电</b>
+                                        </span>
+                                        <span style="width: 25%; text-align: left;">浙江长兴</span>
+                                        <span style="width: 55%; text-align: left;">远离大树和金属物，拔掉电器插头</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                                        <span style="width: 20%; text-align: left;">
+                                            <b>雷电</b>
+                                        </span>
+                                        <span style="width: 25%; text-align: left;">福建永安</span>
+                                        <span style="width: 55%; text-align: left;">远离大树和电线杆，关好门窗</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                                        <span style="width: 20%; text-align: left;">
+                                            <b>雷电</b>
+                                        </span>
+                                        <span style="width: 25%; text-align: left;">福建漳浦</span>
+                                        <span style="width: 55%; text-align: left;">远离大树和电线杆，关好门窗</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                                        <span style="width: 20%; text-align: left;">
+                                            <b>地质灾害</b>
+                                        </span>
+                                        <span style="width: 25%; text-align: left;">山西大宁</span>
+                                        <span style="width: 55%; text-align: left;">远离山坡和大树，住在低洼处的赶紧往高处走</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                    <div class="title">
+                        <!-- <span>蔬菜成交价</span> -->
+                    </div>
+                    <div class="right-bottom-t">
+                        <div class="b-left" id="ceshi3" style="display: none;"></div>
+                        <div class="b-cent" id="ceshi4" style="display: none;"></div>
+                        <div class="b-right" id="ceshi5" style="display: none;"></div>
+                    </div>
+                <!--右下-->
+                <div class="right-bottom">
+                    <div class="title">
+                        <span>农作物销量TOP5</span>
+                    </div>
+                    <div class="right-bottom-t" style="height: calc(100% - 40px); overflow: hidden;">
+                        <div id="salesTop5" style="width: 100%; height: 100%; padding: 10px 0;">
+                            <div class="gun" style="display: flex; width: 100%; border-bottom: 1px solid #0c2c56; padding-bottom: 5px; margin-bottom: 5px;">
+                                <span style="width: 20%; text-align: center;">排名</span>
+                                <span style="width: 40%; text-align: center;">农作物</span>
+                                <span style="width: 40%; text-align: center;">销量(吨)</span>
+                            </div>
+                            <div id="FontScroll2" class="myscroll" style="height: calc(100% - 30px);">
+                                <ul style="padding: 0; margin: 0;">
+                                    <!-- 这里将由JavaScript动态填充数据 -->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/echarts.min.js"></script>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/echart.js"></script>
+    <script src="js/fontscroll.js"></script>
+    <script src="js/china.js"></script>
+
+    <script>
+        //顶部时间
+        function getTime() {
+            var myDate = new Date();
+            var myYear = myDate.getFullYear(); //获取完整的年份(4位,1970-????)
+            var myMonth = myDate.getMonth() + 1; //获取当前月份(0-11,0代表1月)
+            var myToday = myDate.getDate(); //获取当前日(1-31)
+            var myDay = myDate.getDay(); //获取当前星期X(0-6,0代表星期天)
+            var myHour = myDate.getHours(); //获取当前小时数(0-23)
+            var myMinute = myDate.getMinutes(); //获取当前分钟数(0-59)
+            var mySecond = myDate.getSeconds(); //获取当前秒数(0-59)
+            var week = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
+            var nowTime;
+
+            nowTime = myYear + '-' + fillZero(myMonth) + '-' + fillZero(myToday) + '&nbsp;&nbsp;' + fillZero(myHour) + ':' + fillZero(myMinute) + ':' + fillZero(mySecond) + '&nbsp;&nbsp;' + week[myDay] + '&nbsp;&nbsp;';
+            $('#time').html(nowTime);
+        };
+
+        function fillZero(str) {
+            var realNum;
+            if (str < 10) {
+                realNum = '0' + str;
+            } else {
+                realNum = str;
+            }
+            return realNum;
+        }
+        setInterval(getTime, 1000);
+    </script>
+    <script>
+        $(function() {
+            var allLis = document.getElementById("tab_header").getElementsByTagName("li");
+            var allDom = document.getElementById("tab_content").getElementsByClassName("dom");
+
+            // 遍历监听
+            for (var i = 0; i < allLis.length; i++) {
+                var li = allLis[i];
+                li.index = i;
+
+                li.onclick = function() {
+                    for (var j = 0; j < allLis.length; j++) {
+                        allLis[j].className = '';
+                        allDom[j].style.display = 'none';
+                    }
+
+                    this.className = 'selected';
+                    allDom[this.index].style.display = 'block';
+                }
+            }
+        })
+    </script>
+
+    <!-- 数据加载脚本 -->
+    <script>
+        // 加载灾害预警数据
+        function loadAlertsData() {
+            fetch('/api/alerts')
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success && data.data) {
+                        const alerts = data.data;
+                        
+                        // 更新灾害预警列表
+                        const alertsList = document.querySelector('#FontScroll ul');
+                        if (alertsList) {
+                            alertsList.innerHTML = '';
+                            
+                            alerts.slice(0, 10).forEach(alert => {
+                                // 从message中提取地区信息
+                                const regionMatch = alert.message.match(/([^/]+)\/([^/]+)\/([^(]+)/);
+                                const region = regionMatch ? regionMatch[3].trim() : '未知地区';
+                                
+                                const li = document.createElement('li');
+                                li.innerHTML = `
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                                        <span style="width: 20%; text-align: left;">
+                                            <b>${alert.type}</b>
+                                        </span>
+                                        <span style="width: 25%; text-align: left;">${region}</span>
+                                        <span style="width: 55%; text-align: left;">${alert.advice}</span>
+                                    </div>
+                                `;
+                                alertsList.appendChild(li);
+                            });
+                        }
+                    }
+                })
+                .catch(error => {
+                    console.error('加载灾害预警数据失败:', error);
+                    // 如果API调用失败，尝试从CSV加载备用数据
+                    loadAlertsDataFromCSV();
+                });
+        }
+
+        // 加载销量TOP5数据
+        function loadTop5Data() {
+            fetch('/api/top5')
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success && data.data) {
+                        const top5Data = data.data;
+                        
+                        // 更新销量排行列表
+                        const top5List = document.querySelector('#FontScroll2 ul');
+                        if (top5List) {
+                            top5List.innerHTML = '';
+                            
+                            // 按产量排序，取前5名
+                            const sortedData = top5Data.sort((a, b) => parseFloat(b.production) - parseFloat(a.production)).slice(0, 5);
+                            
+                            sortedData.forEach((item, index) => {
+                                const li = document.createElement('li');
+                                li.innerHTML = `
+                                    <div class="fontInner clearfix" style="display: flex; width: 100%; padding: 8px 0; border-bottom: 1px dashed #1f4e79;">
+                                        <span style="width: 20%; text-align: center; font-weight: bold; color: ${index < 3 ? '#ffd700' : '#fff'};">
+                                            ${index + 1}
+                                        </span>
+                                        <span style="width: 40%; text-align: center;">${item.crop}</span>
+                                        <span style="width: 40%; text-align: center;">${parseFloat(item.production).toFixed(1)}</span>
+                                    </div>
+                                `;
+                                top5List.appendChild(li);
+                            });
+                        }
+                    }
+                })
+                .catch(error => {
+                    console.error('加载TOP5数据失败:', error);
+                    // 如果API调用失败，尝试从CSV加载备用数据
+                    loadTop5DataFromCSV();
+                });
+        }
+
+        // 嵌入的灾害预警数据（从data/alerts.csv文件获取的实际数据）
+        const embeddedAlertsData = [
+            { type: '大风', message: '安徽省/安庆市/桐城市(2025-09-19 19:00:26)发布大风：桐城市气象台2025年09月19日18时58分发布大风蓝色预警信号。我市范岗镇等乡镇街道24小时内已经受大风影响，平均风力可达6级以上，或者阵风8级以上可能持续。', advice: '大风天别出门，关紧门窗，收好阳台花盆杂物，远离广告牌和大树，住在低洼地带的要留意积水，提前囤好饮用水...' },
+            { type: '暴雨', message: '江西省/抚州市/崇仁县(2025-09-19 18:58:00)发布暴雨：崇仁县气象台2025年09月19日18时58分发布暴雨橙色预警信号：预计未来3小时内，郭圩乡、石庄乡、桃源乡的部分地区降水可达50毫米以上，并伴有短时强降水、雷电等强对流天气，请注意防范强降雨可能引发', advice: '暴雨来时别出门，远离河道和山坡，低洼地带快转移，囤好饮用水，关好门窗防雷电。' },
+            { type: '雷电', message: '江西省/九江市/修水县(2025-09-19 18:56:00)发布雷电：修水县气象台2025年09月19日18时56分发布雷电黄色预警信号：预计未来6小时内，我县部分乡镇有雷电活动，局地伴有短时强降水、雷暴大风等强对流天气，请注意防范。', advice: '雷雨快来了，别出门！关好门窗，远离大树和电线杆，拔掉电器插头，囤好饮用水，孩子老人待在屋里别乱跑。' },
+            { type: '暴雨', message: '福建省/三明市/大田县(2025-09-19 18:56:00)发布暴雨：大田县气象台2025年09月19日18时56分发布暴雨黄色预警信号：过去1小时我县部分乡镇已出现明显降水，以前坪乡37.3毫米为最大，预计未来2小时我县太华、前坪、奇韬、建设、湖美、华兴等乡镇仍有30', advice: '雨大别出门，远离山坡和大树，低洼地带快转移，囤好饮用水，手机充好电。' },
+            { type: '雷电', message: '新疆维吾尔自治区/阿勒泰地区/吉木乃县(2025-09-19 18:55:42)发布雷电：吉木乃县气象台2025年9月19日18时55分发布雷电黄色预警信号：预计9月19日夜间～20日傍晚，吉木乃县城、乌拉斯特镇、别斯铁热克乡、托斯特乡、喀尔交镇及萨吾尔山沿线将有雷电活动，局地可能出现短时', advice: '雷雨时别出门，远离大树和金属物，关好门窗，拔掉电器插头，家里囤点饮用水，山区注意落石滑坡。' },
+            { type: '雷电', message: '新疆维吾尔自治区/阿勒泰地区/布尔津县(2025-09-19 18:55:30)发布雷电：布尔津县气象台2025年9月19日18时55分发布雷电黄色预警信号：预计9月19日夜间～20日傍晚，我县布尔津镇、窝依莫克镇、也格孜托别乡、冲乎尔镇、阔斯特克镇、杜来提乡以及喀纳斯、禾木景区将有雷电活', advice: '雷雨天别出门，远离大树和电线杆，躲进结实房屋，收好晾晒衣物，提前囤够饮用水。' },
+            { type: '雷电', message: '浙江省/湖州市/长兴县(2025-09-19 18:55:00)发布雷电：长兴县气象台2025年9月19日18时55分发布雷电黄色预警信号：目前煤山地区有强对流云团发展东移，预计今天夜里我县所有乡镇（街道、园区）将出现雷电活动，并伴有短时强降水。请尽量减少外出，做好雷电防御', advice: '雷雨天别出门，关好门窗，远离大树和金属物，拔掉电器插头，手机别充电，囤好饮用水。' },
+            { type: '雷电', message: '福建省/三明市/永安市(2025-09-19 18:54:00)发布雷电：永安市气象台2025年09月19日18时54分继续发布雷电黄色预警信号：预计未来6小时我市部分乡镇有雷电活动，局地伴有短时强降水、6-8级雷雨大风等强对流天气。请注意防范！', advice: '雷雨时别出门，远离大树和电线杆，关好门窗，拔掉电器插头，囤好饮用水，等雷停了再活动。' },
+            { type: '雷电', message: '福建省/漳州市/漳浦县(2025-09-19 18:53:00)发布雷电：漳浦县气象台2025年09月19日18时53分继续发布雷电黄色预警信号：预计未来6小时,我县大部分乡镇仍有雷电活动，局地伴有短时强降水、6～8级雷雨大风等强对流天气，请注意防范！', advice: '雷雨时别出门，远离大树和电线杆，关好门窗，拔掉电器插头，囤好饮用水，沿海地带要防突发大风掀屋顶。' },
+            { type: '雷电', message: '贵州省/黔东南苗族侗族自治州/榕江县(2025-09-19 18:52:40)发布雷电：榕江县气象台9月19日18时52分发布雷电黄色预警信号：预计未来6小时我县两汪、朗洞等乡镇将出现雷雨天气，雷雨中可能伴有短时强降水、大风等强对流天气，请注意防范。', advice: '雷雨时别出门，远离大树和电线杆，躲进屋里关门窗，手机充电要断电，积水低洼地勿去。' },
+            { type: '雷电', message: '新疆维吾尔自治区/阿勒泰地区/哈巴河县(2025-09-19 18:52:05)发布雷电：哈巴河县气象台2025年9月19日18时52分发布雷电黄色预警信号：预计今日夜间至明日白天，阿克齐镇、齐巴尔镇、加依勒玛乡、萨尔塔木乡、库勒拜镇、萨尔布拉克镇、铁热克提乡及北部山区将有雷电活动，可能出', advice: '雷雨天别上山，躲进屋里关门窗，远离大树和铁栏，手机别充电，停用电器防雷击。' },
+            { type: '地质灾害', message: '山西省/临汾市/大宁县(2025-09-19 18:48:56)发布地质灾害：大宁县应急管理局、大宁县自然资源局与大宁县气象局于2025年9月19日18时48分联合发布地质灾害气象风险预警：受较强降水影响，预计未来24小时，太德乡、三多乡、昕水镇、曲峨镇、太古镇地质灾害气象风险', advice: '别出门，远离山坡和大树，住在低洼处的赶紧往高处走，囤好饮用水，随时听广播等通知。' },
+            { type: '雷电', message: '贵州省/铜仁市/思南县(2025-09-19 18:47:33)发布雷电：思南县气象台9月19日18时47分继续发布雷电黄色预警信号：预计未来6小时我县青杠坡、亭子坝、杨家坳等乡镇将出现雷雨天气，雷雨中可能伴有短时强降水、大风等强对流天气，建议停止高空作业和户外作业，请相关', advice: '雷雨时别出门，远离大树和电线杆，关好门窗，拔掉电器插头，避免使用水管洗澡。' },
+            { type: '大雾', message: '山东省/济南市/章丘区(2025-09-19 18:45:00)发布大雾：章丘区气象台2025年09月19日18时45分发布大雾黄色预警信号：预计今天夜间至明天上午我区全部街道（镇）将出现能见度小于500米的雾，局部地区能见度小于200米。请注意防范！', advice: '大雾天别出门，必须外出要慢行、开雾灯；能见度低，远离大树和电线杆；司机朋友减速，保持车距，别抢道。' },
+            { type: '地质灾害', message: '山西省/临汾市/蒲县(2025-09-19 18:44:50)发布地质灾害：蒲县规划和自然资源局和蒲县气象局于2025年9月19日18时44分联合发布地质灾害气象风险预警：受较强降水影响，预计未来24小时，所有乡、镇（街道）地质灾害气象风险预警级别为Ⅳ级（蓝色），有一定地质灾', advice: '别出门，远离山坡和围墙，雨天不去山沟走，发现裂缝快报告，提前搬离低洼处。' }
+        ];
+        
+        // 从嵌入式数据加载灾害预警数据
+        function loadAlertsDataFromCSV() {
+            console.log('从嵌入式数据加载灾害预警数据');
+            console.log(`成功加载 ${embeddedAlertsData.length} 条灾害预警数据`);
+            
+            // 更新灾害预警列表
+            const alertsList = document.querySelector('#FontScroll ul');
+            if (alertsList) {
+                alertsList.innerHTML = '';
+                
+                embeddedAlertsData.slice(0, 10).forEach(alert => {
+                    // 从message中提取地区信息
+                    const regionMatch = alert.message.match(/([^/]+)\/([^/]+)\/([^(]+)/);
+                    const region = regionMatch ? regionMatch[3].trim() : '未知地区';
+                    
+                    const li = document.createElement('li');
+                    li.innerHTML = `
+                        <div class="fontInner clearfix" style="display: flex; width: 100%;">
+                            <span style="width: 20%; text-align: left;">
+                                <b>${alert.type}</b>
+                            </span>
+                            <span style="width: 25%; text-align: left;">${region}</span>
+                            <span style="width: 55%; text-align: left;">${alert.advice}</span>
+                        </div>
+                    `;
+                    alertsList.appendChild(li);
+                });
+            } else {
+                console.error('未找到灾害预警列表元素');
+            }
+        }
+
+        // 嵌入的TOP5数据（从data/top5.csv文件获取的实际数据）
+        const embeddedTop5Data = [
+            { province_code: '410000', province: '河南省', county: '滑县', county_code: '410526', longitude: '114.52', latitude: '35.57', crop: '小麦', production: '120', growth_rate: '5.20%' },
+            { province_code: '410000', province: '河南省', county: '永城市', county_code: '411481', longitude: '116.37', latitude: '33.94', crop: '小麦', production: '105.5', growth_rate: '4.80%' },
+            { province_code: '370000', province: '山东省', county: '曹县', county_code: '371721', longitude: '115.38', latitude: '34.83', crop: '小麦', production: '98.2', growth_rate: '3.50%' },
+            { province_code: '370000', province: '山东省', county: '平度市', county_code: '370283', longitude: '120.07', latitude: '36.77', crop: '小麦', production: '86.7', growth_rate: '2.90%' },
+            { province_code: '130000', province: '河北省', county: '大名县', county_code: '130425', longitude: '115.14', latitude: '36.2', crop: '小麦', production: '82.3', growth_rate: '3.10%' },
+            { province_code: '230000', province: '黑龙江省', county: '五常市', county_code: '230184', longitude: '127.27', latitude: '44.92', crop: '水稻', production: '150.6', growth_rate: '-2.10%' },
+            { province_code: '230000', province: '黑龙江省', county: '嫩江市', county_code: '231183', longitude: '125.23', latitude: '49.15', crop: '玉米', production: '210.3', growth_rate: '8.50%' },
+            { province_code: '430000', province: '湖南省', county: '南县', county_code: '430921', longitude: '112.45', latitude: '29.33', crop: '水稻', production: '78.5', growth_rate: '1.50%' },
+            { province_code: '150000', province: '内蒙古自治区', county: '通辽市科尔沁区', county_code: '150502', longitude: '122.28', latitude: '43.61', crop: '玉米', production: '186.7', growth_rate: '6.20%' },
+            { province_code: '370000', province: '山东省', county: '诸城市', county_code: '370782', longitude: '119.42', latitude: '35.96', crop: '玉米', production: '75.4', growth_rate: '3.80%' }
+        ];
+        
+        // 从嵌入式数据加载TOP5数据
+        function loadTop5DataFromCSV() {
+            console.log('从嵌入式数据加载TOP5数据');
+            console.log(`成功加载 ${embeddedTop5Data.length} 条TOP5数据`);
+            
+            // 更新销量排行列表
+            const top5List = document.querySelector('#FontScroll2 ul');
+            if (top5List) {
+                top5List.innerHTML = '';
+                
+                // 按产量排序，取前5名
+                const sortedData = embeddedTop5Data.sort((a, b) => parseFloat(b.production) - parseFloat(a.production)).slice(0, 5);
+                
+                sortedData.forEach((item, index) => {
+                    const li = document.createElement('li');
+                    li.innerHTML = `
+                        <div class="fontInner clearfix" style="display: flex; width: 100%; padding: 8px 0; border-bottom: 1px dashed #1f4e79;">
+                            <span style="width: 20%; text-align: center; font-weight: bold; color: ${index < 3 ? '#ffd700' : '#fff'};">
+                                ${index + 1}
+                            </span>
+                            <span style="width: 40%; text-align: center;">${item.crop}</span>
+                            <span style="width: 40%; text-align: center;">${parseFloat(item.production).toFixed(1)}</span>
+                        </div>
+                    `;
+                    top5List.appendChild(li);
+                });
+            } else {
+                console.error('未找到TOP5列表元素');
+            }
+        }
+
+        // 页面加载完成后加载数据
+        window.onload = function() {
+            // 直接从CSV文件加载数据，确保能够显示实际数据
+            loadAlertsDataFromCSV();
+            loadTop5DataFromCSV();
+            
+            // 返回主页按钮事件
+            const backToHomeBtn = document.getElementById('back-to-home');
+            if (backToHomeBtn) {
+                backToHomeBtn.addEventListener('click', function() {
+                    window.location.href = 'index.html';
+                });
+            }
+        };
+    </script>
+</body>
+</html>
